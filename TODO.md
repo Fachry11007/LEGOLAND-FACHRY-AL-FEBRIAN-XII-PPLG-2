@@ -1,0 +1,4 @@
+- [x] Edit resources/views/home/penjualan/create.blade.php to add stock display next to product select
+- [x] Update JavaScript to set max on quantity input based on stock and validate quantity <= stock
+- [x] Format total as currency and disable submit if any quantity exceeds stock
+- [x] Test the changes
